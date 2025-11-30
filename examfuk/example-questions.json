@@ -1,0 +1,55 @@
+{
+  "questions": [
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "Geography",
+      "difficulty": "EASY",
+      "content": "What is the capital of France?",
+      "options": ["London", "Paris", "Berlin", "Madrid"],
+      "correctAnswer": "Paris",
+      "points": 5,
+      "orderNum": 1
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "Programming",
+      "difficulty": "EASY",
+      "content": "Which programming language is known for its use in web development?",
+      "options": ["Python", "JavaScript", "Java", "C++"],
+      "correctAnswer": "JavaScript",
+      "points": 5,
+      "orderNum": 2
+    },
+    {
+      "type": "TEXT",
+      "topic": "Programming",
+      "difficulty": "MEDIUM",
+      "content": "Explain the concept of polymorphism in Object-Oriented Programming",
+      "points": 15,
+      "orderNum": 3
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "Networking",
+      "difficulty": "EASY",
+      "content": "What does HTTP stand for?",
+      "options": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "HyperText Transmission Protocol",
+        "High Text Transfer Protocol"
+      ],
+      "correctAnswer": "HyperText Transfer Protocol",
+      "points": 5,
+      "orderNum": 4
+    },
+    {
+      "type": "TEXT",
+      "topic": "Networking",
+      "difficulty": "HARD",
+      "content": "Describe the difference between TCP and UDP protocols",
+      "points": 20,
+      "orderNum": 5
+    }
+  ]
+}

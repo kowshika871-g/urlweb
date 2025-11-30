@@ -1,0 +1,9 @@
+target/
+.mvn/
+*.log
+*.tmp
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore

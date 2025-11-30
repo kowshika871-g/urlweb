@@ -1,0 +1,6 @@
+type,topic,difficulty,content,options,correctAnswer,points,orderNum
+MULTIPLE_CHOICE,Geography,EASY,"What is the capital of France?","London|Paris|Berlin|Madrid",Paris,5,1
+MULTIPLE_CHOICE,Programming,EASY,"Which programming language is known for its use in web development?","Python|JavaScript|Java|C++",JavaScript,5,2
+TEXT,Programming,MEDIUM,"Explain the concept of polymorphism in Object-Oriented Programming",,, 15,3
+MULTIPLE_CHOICE,Networking,EASY,"What does HTTP stand for?","HyperText Transfer Protocol|High Transfer Text Protocol|HyperText Transmission Protocol|High Text Transfer Protocol",HyperText Transfer Protocol,5,4
+TEXT,Networking,HARD,"Describe the difference between TCP and UDP protocols",,, 20,5

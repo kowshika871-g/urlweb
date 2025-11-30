@@ -1,0 +1,14 @@
+# Frontend - React Application
+
+This directory will contain the React frontend application for the IT Interview Exam Portal.
+
+## Technology Stack
+- React 18+
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Monaco Editor
+
+## Getting Started
+Instructions will be added as the project is initialized.

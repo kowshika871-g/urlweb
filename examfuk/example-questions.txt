@@ -1,0 +1,44 @@
+Q: What is the capital of France?
+Type: MULTIPLE_CHOICE
+Topic: Geography
+Difficulty: EASY
+Points: 5
+A) London
+B) Paris
+C) Berlin
+D) Madrid
+Answer: Paris
+
+Q: Which programming language is known for its use in web development?
+Type: MULTIPLE_CHOICE
+Topic: Programming
+Difficulty: EASY
+Points: 5
+A) Python
+B) JavaScript
+C) Java
+D) C++
+Answer: JavaScript
+
+Q: Explain the concept of polymorphism in Object-Oriented Programming
+Type: TEXT
+Topic: Programming
+Difficulty: MEDIUM
+Points: 15
+
+Q: What does HTTP stand for?
+Type: MULTIPLE_CHOICE
+Topic: Networking
+Difficulty: EASY
+Points: 5
+A) HyperText Transfer Protocol
+B) High Transfer Text Protocol
+C) HyperText Transmission Protocol
+D) High Text Transfer Protocol
+Answer: HyperText Transfer Protocol
+
+Q: Describe the difference between TCP and UDP protocols
+Type: TEXT
+Topic: Networking
+Difficulty: HARD
+Points: 20
